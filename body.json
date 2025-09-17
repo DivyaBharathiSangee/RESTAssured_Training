@@ -1,0 +1,10 @@
+{
+      "id": "12bh",
+      "firstname": "Joe",
+      "lastname": "Goldberg",
+      "gender": "male",
+      "courses": [
+        "English",
+        "Spanish"
+      ]
+    }
